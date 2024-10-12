@@ -33,3 +33,7 @@ Page used to host images/gifs for Readme.MD
 ![image](https://github.com/user-attachments/assets/2c72400e-1122-40b2-aa73-4bfc1e212d0f)
 
 
+v1.3.0
+![image](https://github.com/user-attachments/assets/d0a47867-dacc-4fbf-bd52-dafa70c8939d)
+
+
