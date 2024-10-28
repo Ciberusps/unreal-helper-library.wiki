@@ -45,5 +45,5 @@ v1.3.0
 ![image](https://github.com/user-attachments/assets/da940018-2120-4b81-84da-5237e97e9c86)
 ![image](https://github.com/user-attachments/assets/a1212bb9-dc09-45a7-8f3d-354ac8f2afa6)
 ![image](https://github.com/user-attachments/assets/1cfe4ebd-da39-44b3-9955-73ff6e4708ac)
-
+![AI_nodes](https://github.com/user-attachments/assets/1a00afdf-ab36-4e1c-9bd1-1b29c46cd8ac)
 
