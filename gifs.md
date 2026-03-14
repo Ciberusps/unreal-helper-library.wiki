@@ -47,3 +47,4 @@ v1.3.0
 ![image](https://github.com/user-attachments/assets/1cfe4ebd-da39-44b3-9955-73ff6e4708ac)
 ![AI_nodes](https://github.com/user-attachments/assets/1a00afdf-ab36-4e1c-9bd1-1b29c46cd8ac)
 
+<img width="462" height="1040" alt="image" src="https://github.com/user-attachments/assets/915433a6-c1c9-46da-9ab1-c54b31d5fde1" />
